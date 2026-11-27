@@ -31,6 +31,10 @@ same commit rather than copying it.
    `docs/branding/identity.md`, plus 1-2 existing components in
    `app/web/components/` - the new piece must look native to the app,
    not pasted in.
+   Then read the craft rulebooks: `impeccable` (its
+   `reference/craft-floor.md` every time) and `emil-design-eng` (press
+   and hover states, popover origin, easing, durations). They set how
+   well the piece is made; the design system still sets its look.
 2. Design before coding: states (default/hover/focus/active/disabled/
    loading/empty/error), responsive behavior at 360 / 768 / 1280,
    dark mode if the app has it, and the data contract (typed props,
@@ -48,7 +52,9 @@ same commit rather than copying it.
 4. Wire it into the page(s) that needed it; delete any UI it
    replaces.
 5. Verify: `pnpm build` passes; check the rendered route at 360px and
-   1280px widths (screenshot or careful reasoning about the classes).
+   1280px widths with the `screenshot-ui` skill. Run `break-ui` on it
+   (long names, huge counts, empty lists, missing fields) and fix what
+   breaks, then `review-animations` on any motion you added.
 6. **Last (MANDATORY) - keep the ledger honest.** In the SAME commit, add
    or update the component's row in `components/INVENTORY.md` (name, path,
    variants/props, when-to-use, `/component/<name>` link, usage count) AND

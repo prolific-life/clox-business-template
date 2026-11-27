@@ -119,8 +119,11 @@ exact UI you built, in both themes.
 Read each PNG (you're multimodal). Judge it vs the Design Law: opinionated
 direction (not the generic "AI site" look), the loaded type pairing (no
 banned `Inter`/`system-ui`), theme tokens (no hardcoded hexes), real
-hierarchy + spacing, motion where it belongs, dark mode holding up. Fix the
-component; re-shoot. Loop until it clears the bar.
+hierarchy + spacing, motion where it belongs, dark mode holding up. Then
+read the same shots against the craft rulebooks: the Verify and Refuse
+lists in `.claude/skills/impeccable/reference/craft-floor.md` for every
+surface, and the checklist in the `design-taste` skill for any page a
+visitor sees. Fix the component; re-shoot. Loop until it clears the bar.
 
 ## 5. Clean up
 

@@ -151,6 +151,24 @@ surface must obey these, no exceptions:
    reviewer judges the deployed site against the design system's example
    product and the library before the project counts as built; anything
    overlapping, clipped, off-system or generic comes back as a fix list.
+9. **Read the craft rulebooks for every UI task, design or build.** The
+   kit and the design system decide WHAT the product looks like; these
+   skills decide how well it is made. They never change fonts, colors or
+   recipes.
+   - Before any UI edit: `impeccable` (its quality floor, then the
+     reference for the work at hand: type, layout, color, states,
+     responsive, polish).
+   - Before any page a visitor sees: `design-taste` (the kind of business
+     decides what leads the page; write all copy first, by its copy rules;
+     run its checklist against the screenshots).
+   - Before any motion or interaction: `emil-design-eng`, then `animate`
+     to build it, `choreograph` when several things move together,
+     `gestures` for drag and swipe, and `review-animations` before
+     reporting. The Expo app uses `animate-expo`; a web app used on a
+     phone uses `mobile-native`.
+   - Before reporting any component or screen done: `break-ui` (worst-case
+     names, counts and empty data), then `impeccable`'s polish reference.
+   Sources and licences: `.claude/skills/THIRD_PARTY_SKILLS.md`.
 
 ## Marketing routing
 
